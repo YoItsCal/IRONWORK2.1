@@ -1,0 +1,514 @@
+{
+  "days": [
+    {
+      "id": "monday",
+      "day": "MONDAY",
+      "name": "PUSH",
+      "focus": "Chest · Shoulders · Triceps · Neck",
+      "warmup": [
+        {
+          "title": "Universal Neck Prep",
+          "items": [
+            "Gentle Neck CARs — slow half-circles, 5 each direction",
+            "Supine chin tucks — 5–6 reps, 5-second holds",
+            "Shrug → relax — 5 reps, 3-second shrug",
+            "Gentle neck isometrics — forehead and each side, 5-second presses × 2 rounds",
+            "Breathing reset — nasal inhale 4 sec, mouth exhale 6 sec × 4–5 breaths"
+          ]
+        },
+        {
+          "title": "Push-day general preparation",
+          "items": [
+            "Use a gradual general warm-up and lighter rehearsal sets before working sets. A specific push-day warm-up was not included in the supplied notes."
+          ]
+        }
+      ],
+      "cooldown": [
+        {
+          "title": "Cooldown",
+          "items": [
+            "A dedicated Monday cooldown was not included in the supplied notes. Add one when ready."
+          ]
+        }
+      ],
+      "exercises": [
+        [
+          "Feet-Elevated Deficit Push-Ups",
+          4,
+          "8–15",
+          "Bodyweight",
+          "1–2 reps shy of failure; feet elevated on bed/chair/couch, hands on DB handles for deeper range."
+        ],
+        [
+          "DB Squeeze Floor Press",
+          3,
+          "8–12",
+          "20–25 kg",
+          "Press dumbbells tightly together throughout each rep."
+        ],
+        [
+          "Single-Arm DB Floor Press",
+          3,
+          "6–8 / side",
+          "28 kg",
+          "Lightly tap triceps to floor; do not rest at the bottom."
+        ],
+        [
+          "Floor Chest Fly (with Squeeze)",
+          3,
+          "10–15",
+          "15–17 kg",
+          "Slow stretch; drive biceps together at the top."
+        ],
+        [
+          "DB Shoulder Press (2-sec pause)",
+          3,
+          "6–8",
+          "18 kg",
+          "Pause for 2 seconds."
+        ],
+        [
+          "Lateral Raise (mechanical drop set)",
+          3,
+          "10 + partials",
+          "4–7 kg",
+          "Mechanical drop set."
+        ],
+        [
+          "Overhead Triceps Extension",
+          3,
+          "8–10",
+          "DB 20 kg / Bar 25–30 kg",
+          ""
+        ],
+        [
+          "Supine Neck Curls",
+          3,
+          "15–25",
+          "Bodyweight or 2.5–5 kg",
+          "Towel-wrapped plate on forehead; slow 2-sec negative. Confirm suitability with clinician before loaded neck work."
+        ],
+        [
+          "Prone Neck Extensions",
+          3,
+          "15–25",
+          "Bodyweight or 2.5–5 kg",
+          "Towel-wrapped plate on back of head; controlled tempo. Confirm suitability with clinician before loaded neck work."
+        ]
+      ],
+      "finishers": [
+        {
+          "name": "Core Finisher A · Anti-Extension",
+          "rounds": "2 rounds",
+          "items": [
+            "Plank — 60 sec",
+            "Dead Bug — 10–12 / side",
+            "Hollow Body Hold — 20–30 sec"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wednesday",
+      "day": "WEDNESDAY",
+      "name": "PULL",
+      "focus": "Back · Rear Delts · Biceps · Abs · Forearms",
+      "warmup": [
+        {
+          "title": "Universal Neck Prep",
+          "items": [
+            "Gentle Neck CARs — slow half-circles, 5 each direction",
+            "Supine chin tucks — 5–6 reps, 5-second holds",
+            "Shrug → relax — 5 reps, 3-second shrug",
+            "Gentle neck isometrics — forehead and each side, 5-second presses × 2 rounds",
+            "Breathing reset — nasal inhale 4 sec, mouth exhale 6 sec × 4–5 breaths"
+          ]
+        },
+        {
+          "title": "General Heat · 2 min",
+          "items": [
+            "Brisk walk or march",
+            "Arm swings × 20"
+          ]
+        },
+        {
+          "title": "Shoulder & Scap Activation · 3 min",
+          "items": [
+            "Light DB rear delt fly × 15",
+            "Scapular push-ups × 10",
+            "Shoulder CARs × 5 / side"
+          ]
+        },
+        {
+          "title": "Back, Elbow & Grip Prep · 3 min",
+          "items": [
+            "Cat–Cow × 6",
+            "Prone Y-Raise (DBs) × 12",
+            "Very light DB hammer curls × 15"
+          ]
+        },
+        {
+          "title": "Core Primer · 1–2 min",
+          "items": [
+            "Bird Dogs × 8 / side",
+            "Standing DB twists × 10 / side"
+          ]
+        }
+      ],
+      "cooldown": [
+        {
+          "title": "Neck Decompression",
+          "items": [
+            "Upper Trap Stretch — 30 sec / side",
+            "Levator Scap Stretch (look into armpit) — 30 sec / side"
+          ]
+        },
+        {
+          "title": "Back & Lats",
+          "items": [
+            "Overhead Lat Stretch — 30 sec / side",
+            "Seated Forward Fold — 45 sec"
+          ]
+        },
+        {
+          "title": "Arms & Forearms",
+          "items": [
+            "Cross-Body Shoulder Stretch — 30 sec / side",
+            "Wrist Flexor Stretch — 30 sec",
+            "Wrist Extensor Stretch — 30 sec"
+          ]
+        },
+        {
+          "title": "Nervous System Reset",
+          "items": [
+            "Supine breathing — 1 min"
+          ]
+        }
+      ],
+      "exercises": [
+        [
+          "Single-Arm DB Row (2-sec squeeze)",
+          4,
+          "6–8 / side",
+          "25 kg",
+          "2-second squeeze."
+        ],
+        [
+          "Bent-Over Row (3-sec negative)",
+          4,
+          "8–10",
+          "35 kg",
+          "3-second negative."
+        ],
+        [
+          "Pronated (Overhand) DB Row (Pull-Up Sim)",
+          3,
+          "10–12",
+          "35 kg",
+          "Flare elbows slightly out."
+        ],
+        [
+          "Dumbbell Pullover (Lat Width Focus)",
+          3,
+          "12–15",
+          "Light to moderate",
+          "Lat-width focus; mimics a lat pulldown."
+        ],
+        [
+          "Rear Delt Fly (1-sec hold)",
+          3,
+          "12–15",
+          "5–8 kg",
+          "1-second hold."
+        ],
+        [
+          "DB Shrugs (hold last rep 20 sec)",
+          3,
+          "10–12",
+          "35 kg",
+          "Hold final rep for 20 seconds."
+        ],
+        [
+          "Curl Bar Bicep Curls",
+          3,
+          "6–8",
+          "35 kg",
+          ""
+        ],
+        [
+          "Hammer Curls (drop set)",
+          2,
+          "8–10 + drop",
+          "15 kg",
+          "Drop set."
+        ]
+      ],
+      "finishers": [
+        {
+          "name": "Core Finisher B · Obliques",
+          "rounds": "2 rounds",
+          "items": [
+            "Side Plank — 40 sec / side",
+            "Russian Twists — 16 reps",
+            "Lying Leg Raises — 12–15 reps"
+          ]
+        },
+        {
+          "name": "Grip Finisher",
+          "rounds": "5 min · 2 rounds",
+          "items": [
+            "Farmer’s Carry — 30–40 sec per round"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "friday",
+      "day": "FRIDAY",
+      "name": "ARMS + DELTS",
+      "focus": "Arms · Shoulders · Chest · Neck · Abs · Forearms",
+      "warmup": [
+        {
+          "title": "Universal Neck Prep",
+          "items": [
+            "Gentle Neck CARs — slow half-circles, 5 each direction",
+            "Supine chin tucks — 5–6 reps, 5-second holds",
+            "Shrug → relax — 5 reps, 3-second shrug",
+            "Gentle neck isometrics — forehead and each side, 5-second presses × 2 rounds",
+            "Breathing reset — nasal inhale 4 sec, mouth exhale 6 sec × 4–5 breaths"
+          ]
+        },
+        {
+          "title": "Blood Flow · 2 min",
+          "items": [
+            "March in place",
+            "Arm circles × 15 each direction"
+          ]
+        },
+        {
+          "title": "Shoulder & Elbow Prep · 4 min",
+          "items": [
+            "Side-Lying DB External Rotation × 12 / side",
+            "Light Curl Bar Skull Crushers × 15",
+            "Light DB Lateral Raises × 12",
+            "Wall Slides × 8"
+          ]
+        },
+        {
+          "title": "Wrist & Forearm Prep · 2 min",
+          "items": [
+            "Wrist Circles × 10 each direction",
+            "Reverse Wrist Curls (light DBs) × 15",
+            "Open/Close Hands × 20"
+          ]
+        },
+        {
+          "title": "Core Activation · 1–2 min",
+          "items": [
+            "Dead Bugs × 8 / side",
+            "Standing Side Crunch × 10 / side"
+          ]
+        }
+      ],
+      "cooldown": [
+        {
+          "title": "Neck & Shoulder Release",
+          "items": [
+            "Upper Trap Stretch — 30 sec / side",
+            "Levator Scap Stretch — 30 sec / side",
+            "Chest / Front Delt Stretch — 30 sec"
+          ]
+        },
+        {
+          "title": "Arms & Forearms",
+          "items": [
+            "Overhead Triceps Stretch — 30 sec / side",
+            "Wrist Flexor Stretch — 30 sec",
+            "Wrist Extensor Stretch — 30 sec"
+          ]
+        },
+        {
+          "title": "Core & Spine",
+          "items": [
+            "Child’s Pose — 45 sec",
+            "Slow nasal breathing — 1 min"
+          ]
+        }
+      ],
+      "exercises": [
+        [
+          "Deficit DB Push-Ups (Flat)",
+          3,
+          "1–2 reps shy of failure",
+          "Bodyweight",
+          "3-second slow lower; drive hands inward on push."
+        ],
+        [
+          "Curl Bar Bicep Curls",
+          4,
+          "6–8",
+          "35 kg",
+          ""
+        ],
+        [
+          "Curl Bar Skull Crushers",
+          4,
+          "6–8",
+          "35 kg",
+          ""
+        ],
+        [
+          "DB Arnold Press",
+          3,
+          "8–10",
+          "18 kg",
+          ""
+        ],
+        [
+          "Prone Floor Y-Raises",
+          3,
+          "10–12",
+          "2–5 kg",
+          ""
+        ],
+        [
+          "Lateral Raise Giant Set",
+          3,
+          "20",
+          "9–10 kg",
+          "Giant set."
+        ],
+        [
+          "Zottman Curls",
+          2,
+          "10",
+          "15 kg",
+          "2–3 sets in supplied plan; default display is 2, editable in log."
+        ],
+        [
+          "Overhead Triceps Extension",
+          2,
+          "10–12",
+          "20 kg",
+          ""
+        ],
+        [
+          "Supine Neck Curls",
+          3,
+          "15–25",
+          "Bodyweight or 2.5–5 kg",
+          "Towel-wrapped plate on forehead; slow 2-sec negative. Confirm suitability with clinician before loaded neck work."
+        ],
+        [
+          "Prone Neck Extensions",
+          3,
+          "15–25",
+          "Bodyweight or 2.5–5 kg",
+          "Towel-wrapped plate on back of head; controlled tempo. Confirm suitability with clinician before loaded neck work."
+        ]
+      ],
+      "finishers": [
+        {
+          "name": "Core Finisher C · Braced Core",
+          "rounds": "2 rounds",
+          "items": [
+            "Weighted Sit-Ups — 10–12 reps",
+            "DB Side Bends — 10–12 / side",
+            "Flutter Kicks — 30–40 sec"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sunday",
+      "day": "SUNDAY",
+      "name": "LEGS",
+      "focus": "Quads · Glutes · Hamstrings",
+      "warmup": [
+        {
+          "title": "Leg Warm-Up · 9–11 min",
+          "items": [
+            "Bodyweight Squats × 20",
+            "Hip Circles × 8 / side",
+            "Walking Lunges × 10 steps",
+            "Leg Swings × 10 / side",
+            "Glute Bridges × 12",
+            "Lateral Step-Outs × 10 / side",
+            "Single-Leg RDL × 6 / side",
+            "Standing Calf Raises × 15",
+            "Ankle Circles × 10 / side",
+            "Neck prep optional if tight"
+          ]
+        }
+      ],
+      "cooldown": [
+        {
+          "title": "Leg Cooldown · 7–9 min",
+          "items": [
+            "Hamstring Stretch — 45 sec / side",
+            "Hip Flexor Stretch — 30 sec / side",
+            "Figure-4 Glute Stretch — 30 sec / side",
+            "Calf Stretch — 30 sec / side",
+            "Knee-to-Chest — 30 sec",
+            "Deep breathing — 1 min"
+          ]
+        }
+      ],
+      "exercises": [
+        [
+          "Bulgarian Split Squat",
+          4,
+          "8–10 / leg",
+          "11–18+ kg",
+          ""
+        ],
+        [
+          "DB Romanian Deadlift (3-sec stretch)",
+          4,
+          "8–10",
+          "14–22 kg",
+          "3-second stretch."
+        ],
+        [
+          "Goblet Squat (1.5 reps)",
+          3,
+          "10",
+          "11–18 kg",
+          "1.5 reps."
+        ],
+        [
+          "EZ-Bar Couch Leg Extension",
+          3,
+          "15",
+          "15 kg",
+          ""
+        ],
+        [
+          "Hip Thrust (2-sec squeeze)",
+          4,
+          "10–12",
+          "14–22 kg",
+          "2-second squeeze."
+        ],
+        [
+          "Standing Calf Raise (pause)",
+          4,
+          "12–15",
+          "9–13 kg",
+          "Pause each rep."
+        ]
+      ],
+      "finishers": [
+        {
+          "name": "Mini Glute Finisher",
+          "rounds": "1 round",
+          "items": [
+            "Glute Bridge Hold — 30 sec",
+            "Donkey Kicks — 12 / side",
+            "Bodyweight Squats — 15 reps"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en">
+<head>
+<link rel="apple-touch-icon" href="icon-180.png">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#111614"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="icon.svg">
+<title>IRONWORK 2.0</title>
+<style>
+:root{--bg:#101412;--panel:#191f1c;--panel2:#222a25;--line:#303a33;--muted:#9aa69e;--lime:#d7ff69;--white:#f4f7f2;--red:#ff9b88}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--white);font-family:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;padding-bottom:88px}
+header{padding:22px 18px 16px;background:linear-gradient(145deg,#1a211d,#101412);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5}
+.brand{display:flex;justify-content:space-between;align-items:center}.logo{font-weight:950;letter-spacing:.08em;font-size:25px;color:var(--lime)}.sub{font-size:9px;letter-spacing:.18em;color:var(--muted);margin-top:3px}.pill{border:1px solid #526344;color:var(--lime);border-radius:99px;padding:6px 9px;font-size:9px;letter-spacing:.12em}
+main{max-width:760px;margin:auto;padding:16px}.hero{padding:20px;border-radius:18px;background:linear-gradient(135deg,#252e28,#171d19);border:1px solid var(--line);margin-bottom:14px}.eyebrow{font-size:10px;letter-spacing:.16em;color:var(--muted);font-weight:700}.hero h1{font-size:29px;line-height:1.05;margin:8px 0;color:var(--lime)}.hero p{color:#bac4bc;font-size:13px;margin:0;line-height:1.5}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:16px}.stat{background:#121815;border:1px solid var(--line);border-radius:12px;padding:11px}.stat b{font-size:21px;color:var(--lime);display:block}.stat span{font-size:9px;color:var(--muted);letter-spacing:.1em}
+.tabs{display:flex;gap:7px;overflow:auto;margin:14px 0;padding-bottom:3px}.tab{white-space:nowrap;border:1px solid var(--line);background:var(--panel);color:var(--muted);border-radius:10px;padding:10px 13px;font-weight:800;font-size:11px}.tab.active{background:var(--lime);color:#141914;border-color:var(--lime)}
+.section{background:var(--panel);border:1px solid var(--line);border-radius:16px;margin:12px 0;overflow:hidden}.section-head{padding:14px 15px;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid var(--line)}h2{font-size:14px;margin:0;letter-spacing:.04em}.section-body{padding:13px 15px}.muted{color:var(--muted)}.small{font-size:11px}.exercise{padding:14px 0;border-bottom:1px solid #2a332d}.exercise:last-child{border:0}.ex-top{display:flex;justify-content:space-between;gap:10px;align-items:flex-start}.ex-name{font-weight:800;font-size:13px;line-height:1.35}.prescription{font-size:10px;color:var(--muted);margin-top:5px}.tag{font-size:9px;color:var(--lime);border:1px solid #46533e;border-radius:99px;padding:5px 7px;white-space:nowrap}
+.fields{display:grid;grid-template-columns:repeat(3,1fr);gap:7px;margin-top:11px}.field label{display:block;font-size:9px;color:var(--muted);letter-spacing:.1em;margin-bottom:5px}.field input,.week-input{width:100%;border:1px solid #3a463e;background:#111713;color:var(--white);border-radius:9px;padding:10px 8px;font-size:13px;min-width:0}.field input:focus,.week-input:focus{outline:1px solid var(--lime);border-color:var(--lime)}.notes{font-size:11px;color:#b5c0b7;line-height:1.45;margin-top:9px}.savehint{font-size:10px;color:var(--lime);margin-top:8px}
+details summary{list-style:none;cursor:pointer;font-weight:800;font-size:12px;display:flex;justify-content:space-between;padding:13px 0}details summary::-webkit-details-marker{display:none}.prep-group{padding:10px 0;border-bottom:1px solid #2a332d}.prep-group:last-child{border:0}.prep-group h3{font-size:11px;color:var(--lime);margin:0 0 7px}.prep-group ul{padding-left:17px;margin:0;color:#c1cbc3;font-size:11px;line-height:1.75}
+.finisher{background:#121815;border:1px solid var(--line);border-radius:12px;padding:12px;margin:9px 0}.finisher b{font-size:12px}.finisher ul{margin:8px 0 0;padding-left:18px;color:#c1cbc3;font-size:11px;line-height:1.7}
+.weekrow{display:flex;align-items:center;gap:8px;margin:12px 0}.weekrow label{font-size:10px;color:var(--muted);letter-spacing:.12em}.weekrow input{width:75px}
+.chart{height:150px;display:flex;align-items:end;gap:7px;padding:12px 4px 0;border-bottom:1px solid var(--line)}.barwrap{flex:1;height:100%;display:flex;flex-direction:column;justify-content:end;align-items:center;gap:5px}.bar{width:100%;max-width:32px;background:linear-gradient(0deg,#8aa83d,var(--lime));border-radius:6px 6px 2px 2px;min-height:3px}.barlabel{font-size:9px;color:var(--muted)}.barvalue{font-size:9px;color:var(--lime)}
+button{cursor:pointer}.action{border:1px solid var(--line);background:var(--panel2);color:var(--white);padding:10px 12px;border-radius:10px;font-weight:700;font-size:11px}.action.primary{background:var(--lime);color:#131812;border-color:var(--lime)}.action.danger{color:var(--red)}.bottom{position:fixed;bottom:0;left:0;right:0;background:#121815ed;backdrop-filter:blur(16px);border-top:1px solid var(--line);display:flex;justify-content:center;gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));z-index:8}.bottom button{flex:1;max-width:180px;background:transparent;border:0;color:var(--muted);font-size:10px;font-weight:800;padding:8px}.bottom button.active{color:var(--lime)}.bottom span{display:block;font-size:17px;margin-bottom:3px}
+.notice{padding:11px;border-radius:10px;background:#242d25;color:#c4d2c6;font-size:11px;line-height:1.5;margin:10px 0}.empty{padding:25px;text-align:center;color:var(--muted);font-size:12px}.hidden{display:none!important}
+@media(min-width:650px){main{padding:22px}.hero h1{font-size:36px}.exercise{padding:16px 0}}
+</style>
+</head>
+<body>
+<header><div class="brand"><div><div class="logo">IRONWORK<span style="color:#fff">.</span></div><div class="sub">PERSONAL PERFORMANCE SYSTEM · 2.0</div></div><div class="pill">TRAINING LOG</div></div></header>
+<main>
+<div id="dashboard">
+ <div class="hero"><div class="eyebrow">YOUR TRAINING SYSTEM</div><h1>BUILT BY<br>CONSISTENCY.</h1><p>Four training days. One evolving record. Log every session and track your strength over time.</p>
+ <div class="stats"><div class="stat"><b>04</b><span>TRAINING DAYS</span></div><div class="stat"><b id="loggedCount">0</b><span>LOGGED ENTRIES</span></div><div class="stat"><b id="prCount">0</b><span>EXERCISE PRs</span></div></div></div>
+ <div class="eyebrow">WEEKLY SPLIT</div><div class="tabs" id="dayTabs"></div><div id="dayContent"></div>
+</div>
+<div id="progress" class="hidden">
+ <div class="hero"><div class="eyebrow">PERFORMANCE ANALYTICS</div><h1>PROGRESS<br>OVER TIME.</h1><p>Your logged training history, personal bests and exercise-by-exercise progression.</p></div>
+ <div class="section"><div class="section-head"><h2>EXERCISE PROGRESSION</h2></div><div class="section-body"><label class="eyebrow" for="exerciseSelect">SELECT EXERCISE</label><select id="exerciseSelect" class="week-input" style="margin-top:8px"></select><div id="progressChart"></div></div></div>
+ <div class="section"><div class="section-head"><h2>PERSONAL RECORDS</h2></div><div class="section-body" id="prs"></div></div>
+</div>
+<div id="settings" class="hidden">
+ <div class="hero"><div class="eyebrow">YOUR DATA</div><h1>YOUR WORK.<br>YOUR RECORD.</h1><p>Workout entries are saved in this browser on this device. Export a backup regularly.</p></div>
+ <div class="section"><div class="section-head"><h2>BACKUP & RESTORE</h2></div><div class="section-body"><p class="small muted">Export your training log as a JSON backup, or restore a previous backup on this device.</p><button class="action primary" id="exportBtn">Export training backup</button> <label class="action" for="importFile" style="display:inline-block">Import backup</label><input id="importFile" type="file" accept="application/json" class="hidden"><div class="notice">Your log is stored locally in this browser. Clearing Safari website data or changing devices can remove it. Export backups to keep a copy.</div><button class="action danger" id="clearBtn">Clear all logged data</button></div></div>
+ <div class="section"><div class="section-head"><h2>PROGRAMME NOTES</h2></div><div class="section-body small muted">The plan preserves the supplied exercise prescriptions. Monday's specific warm-up and cooldown were not included in the original notes, so those sections are marked for completion rather than invented. Loaded neck curls/extensions are retained as supplied, but consider clinician clearance before performing loaded neck work, particularly given your previously discussed neck and breathing symptoms.</div></div>
+</div>
+</main>
+<nav class="bottom"><button class="active" data-page="dashboard"><span>⌂</span>WORKOUTS</button><button data-page="progress"><span>↗</span>PROGRESS</button><button data-page="settings"><span>⚙</span>DATA & SETTINGS</button></nav>
+<script>
+let workouts;
+let log = {}; try { log = JSON.parse(localStorage.getItem('ironwork-log-v1') || '{}') || {}; } catch {}
+let currentDay = 'monday', currentWeek = 1;
+const $ = s => document.querySelector(s);
+const esc = x => String(x ?? '').replace(/[&<>\"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','\"':'&quot;',"'":'&#39;'}[c]));
+const save = () => localStorage.setItem('ironwork-log-v1', JSON.stringify(log));
+const key = (week,day,index) => `${week}|${day}|${index}`;
+function weekValue(){return currentWeek}
+function allExercises(){return workouts.days.flatMap(d=>d.exercises.map((e,i)=>({day:d,exercise:e,index:i,id:`${d.id}-${i}`})))}
+function entryFor(week,day,index){return log[key(week,day,index)] || {}}
+function renderTabs(){ $('#dayTabs').innerHTML=workouts.days.map(d=>`<button class="tab ${d.id===currentDay?'active':''}" data-day="${d.id}">${d.day.slice(0,3)} · ${d.name}</button>`).join('');document.querySelectorAll('[data-day]').forEach(b=>b.onclick=()=>{currentDay=b.dataset.day;renderTabs();renderDay()})}
+function prepHTML(groups){return groups.map(g=>`<div class="prep-group"><h3>${g.title}</h3><ul>${g.items.map(x=>`<li>${x}</li>`).join('')}</ul></div>`).join('')}
+function renderDay(){
+ const d=workouts.days.find(x=>x.id===currentDay); if(!d)return;
+ const ex=d.exercises;
+ $('#dayContent').innerHTML=`
+ <div class="hero"><div class="eyebrow">${d.day} · TRAINING SESSION</div><h1 style="font-size:28px;margin:7px 0">${d.name}</h1><p>${d.focus}</p></div>
+ <div class="section"><div class="section-head"><h2>WEEKLY LOG</h2><span class="tag">WEEK ${currentWeek}</span></div><div class="section-body"><div class="weekrow"><label>TRAINING WEEK</label><button class="action" id="prevWeek">−</button><input class="week-input" id="weekInput" type="number" min="1" max="999" value="${currentWeek}"><button class="action" id="nextWeek">+</button></div><div class="small muted">Each week is stored separately. Previous weeks remain unchanged when you move forward.</div></div></div>
+ <div class="section"><div class="section-head"><h2>WARM-UP PROTOCOL</h2><span class="tag">${d.warmup.length} SECTIONS</span></div><div class="section-body"><details><summary>View warm-up routine <span>＋</span></summary>${prepHTML(d.warmup)}</details></div></div>
+ <div class="section"><div class="section-head"><h2>WORKING SETS</h2><span class="tag">${ex.length} EXERCISES</span></div><div class="section-body">${ex.map((e,i)=>{const v=entryFor(currentWeek,d.id,i);return `<div class="exercise"><div class="ex-top"><div><div class="ex-name">${String(i+1).padStart(2,'0')} · ${e[0]}</div><div class="prescription">PLAN · ${e[1]} SETS · ${e[2]} REPS · ${e[3]}</div></div><span class="tag">${e[1]} SETS</span></div>${e[4]?`<div class="notes">${e[4]}</div>`:''}<div class="fields"><div class="field"><label>WEIGHT (KG)</label><input type="text" inputmode="decimal" placeholder="${e[3]}" data-field="weight" data-index="${i}" value="${esc(v.weight)}"></div><div class="field"><label>REPS COMPLETED</label><input type="text" inputmode="text" placeholder="${e[2]}" data-field="reps" data-index="${i}" value="${esc(v.reps)}"></div><div class="field"><label>SETS DONE</label><input type="number" min="0" max="30" placeholder="${e[1]}" data-field="sets" data-index="${i}" value="${esc(v.sets)}"></div></div><div class="field" style="margin-top:8px"><label>SESSION NOTES</label><input type="text" placeholder="How did it feel? Any rep PRs?" data-field="notes" data-index="${i}" value="${esc(v.notes)}"></div><div class="savehint" id="saved-${i}">${v.weight||v.reps?'✓ SAVED IN WEEK '+currentWeek:''}</div></div>`}).join('')}</div></div>
+ <div class="section"><div class="section-head"><h2>FINISHERS</h2></div><div class="section-body">${d.finishers.map(f=>`<div class="finisher"><b>${f.name}</b><div class="prescription">${f.rounds}</div><ul>${f.items.map(x=>`<li>${x}</li>`).join('')}</ul></div>`).join('')}</div></div>
+ <div class="section"><div class="section-head"><h2>COOLDOWN & RESET</h2></div><div class="section-body"><details><summary>View cooldown routine <span>＋</span></summary>${prepHTML(d.cooldown)}</details></div></div>`;
+ $('#prevWeek').onclick=()=>{currentWeek=Math.max(1,currentWeek-1);renderDay()};
+ $('#nextWeek').onclick=()=>{currentWeek++;renderDay()};
+ $('#weekInput').onchange=e=>{currentWeek=Math.max(1,Math.min(999,Number(e.target.value)||1));renderDay()};
+ document.querySelectorAll('[data-field]').forEach(input=>input.addEventListener('change',e=>{
+   const i=Number(e.target.dataset.index), field=e.target.dataset.field, k=key(currentWeek,d.id,i);
+   log[k]=log[k]||{};log[k][field]=e.target.value;log[k].updated=new Date().toISOString();save();
+   $(`#saved-${i}`).textContent='✓ SAVED IN WEEK '+currentWeek;updateStats();
+ }));
+}
+function updateStats(){
+ const entries=Object.values(log).filter(v=>v.weight||v.reps||v.sets);
+ $('#loggedCount').textContent=entries.length;
+ let prs=0;const seen={};
+ allExercises().forEach(({day,exercise,index,id})=>{
+   const vals=Object.entries(log).filter(([k,v])=>k.endsWith(`|${day.id}|${index}`)&&v.weight).map(([k,v])=>Number(v.weight)).filter(Number.isFinite);
+   if(vals.length){seen[id]=Math.max(...vals);prs++}
+ });
+ $('#prCount').textContent=prs;
+}
+function renderProgress(){
+ const select=$('#exerciseSelect'), items=allExercises();
+ select.innerHTML=items.map(x=>`<option value="${x.id}">${x.exercise[0]}</option>`).join('');
+ select.onchange=drawChart;drawChart();renderPRs();
+}
+function drawChart(){
+ const id=$('#exerciseSelect').value, item=allExercises().find(x=>x.id===id);if(!item)return;
+ const vals=[];
+ for(let w=1;w<=Math.max(8,currentWeek);w++){const v=entryFor(w,item.day.id,item.index);if(v.weight&&Number.isFinite(Number(v.weight)))vals.push({week:w,weight:Number(v.weight),reps:v.reps||''})}
+ const el=$('#progressChart');
+ if(!vals.length){el.innerHTML='<div class="empty">No weight entries yet. Log this exercise in a workout week to see your progression here.</div>';return}
+ const max=Math.max(...vals.map(x=>x.weight)),min=Math.min(0,...vals.map(x=>x.weight));
+ el.innerHTML=`<div class="small muted" style="margin:14px 0 3px">WEIGHT LOGGED · KG</div><div class="chart">${vals.map(v=>`<div class="barwrap"><div class="barvalue">${v.weight}</div><div class="bar" style="height:${Math.max(4,(v.weight/(max||1))*105)}px"></div><div class="barlabel">W${v.week}</div></div>`).join('')}</div><div class="notice">Highest logged weight: <b>${max} kg</b>. Reps are stored alongside each weekly entry. Use consistent equipment and range of motion when comparing performance.</div>`;
+}
+function renderPRs(){
+ const holder=$('#prs'), rows=[];
+ allExercises().forEach(x=>{
+   const vals=Object.entries(log).filter(([k,v])=>k.endsWith(`|${x.day.id}|${x.index}`)&&v.weight).map(([k,v])=>({week:Number(k.split('|')[0]),weight:Number(v.weight),reps:v.reps||''})).filter(v=>Number.isFinite(v.weight));
+   if(vals.length){const best=vals.reduce((a,b)=>b.weight>a.weight?b:a);rows.push(`<div class="exercise"><div class="ex-name">${x.exercise[0]}</div><div class="prescription">BEST LOGGED · ${best.weight} KG · WEEK ${best.week}${best.reps?' · '+best.reps+' REPS':''}</div></div>`)}
+ });
+ holder.innerHTML=rows.length?rows.join(''):'<div class="empty">Your personal records will appear here once you start logging workouts.</div>';
+}
+function showPage(page){
+ ['dashboard','progress','settings'].forEach(p=>$('#'+p).classList.toggle('hidden',p!==page));
+ document.querySelectorAll('.bottom button').forEach(b=>b.classList.toggle('active',b.dataset.page===page));
+ if(page==='progress')renderProgress();
+ if(page==='dashboard'){renderDay();updateStats();}
+}
+document.querySelectorAll('.bottom button').forEach(b=>b.onclick=()=>showPage(b.dataset.page));
+$('#exportBtn').onclick=()=>{const blob=new Blob([JSON.stringify({version:1,exported:new Date().toISOString(),log},null,2)],{type:'application/json'});const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='ironwork-training-backup.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),60000)};
+$('#importFile').onchange=async e=>{const f=e.target.files[0];if(!f)return;try{const obj=JSON.parse(await f.text());if(!obj.log)throw Error('Invalid backup');log=obj.log;save();renderDay();updateStats();alert('Backup restored.');}catch(err){alert('Could not read that backup file.')}};
+$('#clearBtn').onclick=()=>{if(confirm('Delete all logged workout data from this browser? Export a backup first if you want to keep it.')){log={};save();updateStats();alert('Workout log cleared.')}};
+async function init(){
+ try{const r=await fetch('workouts.json');workouts=await r.json()}catch(e){document.body.innerHTML='<div style="padding:30px;color:white">Could not load workouts.json. Keep it beside index.html when hosting IRONWORK.</div>';return}
+ renderTabs();renderDay();updateStats();
+ if('serviceWorker' in navigator && location.protocol.startsWith('http'))navigator.serviceWorker.register('./sw.js').catch(()=>{});
+}
+init();
+</script>
+</body></html>
